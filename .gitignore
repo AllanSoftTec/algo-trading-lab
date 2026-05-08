@@ -1,0 +1,28 @@
+# MT5 compiled files
+*.ex5
+
+# Logs
+*.log
+
+# Tester cache
+*.opt
+*.set
+*.fxt
+*.hst
+
+# VSCode
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Backtests
+backtests/temp/
+
+# Datasets temporários
+datasets/temp/
+
+# SQLite
+*.db-shm
+*.db-wal
